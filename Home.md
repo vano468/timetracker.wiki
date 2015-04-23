@@ -1,5 +1,3 @@
-# Система учета рабочего времени
-
 ### Спецификации
 https://docs.google.com/document/d/1EGScZPR4rf0Z_n2doW9RQdI7lPksNWSLLQS3STNMqyw
 
