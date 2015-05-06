@@ -6,3 +6,6 @@ https://docs.google.com/document/d/1DK9ulPvkqNB0K_2yYG7giuypwYdD19yuF1XKFCXYYmU
 
 ### Прототипы интерфейсов
 http://ninjamock.com/s/vtmrcy
+
+### Тест-план
+https://docs.google.com/document/d/1hqfhrKqC-rgqtkJNCTE4XzkNDyElIIyRXisdyAoJMv0
