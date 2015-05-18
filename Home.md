@@ -10,6 +10,6 @@ http://ninjamock.com/s/vtmrcy
 ### Тест-план
 https://docs.google.com/document/d/1hqfhrKqC-rgqtkJNCTE4XzkNDyElIIyRXisdyAoJMv0
 
-### Результат функционального тестирования с указанием ошибок
+### Результаты функционального тестирования с указанием ошибок
 
 https://docs.google.com/document/d/15Ub4K7aH4mlYkTKDkKAt7gybiKyWamr-YREgN97cusU/edit?usp=sharing
