@@ -13,3 +13,6 @@ https://docs.google.com/document/d/1hqfhrKqC-rgqtkJNCTE4XzkNDyElIIyRXisdyAoJMv0
 ### Результаты функционального тестирования с указанием ошибок
 
 https://docs.google.com/document/d/15Ub4K7aH4mlYkTKDkKAt7gybiKyWamr-YREgN97cusU/edit?usp=sharing
+
+### План-отчет для нагрузочного тестирования (версия в работе)
+https://docs.google.com/document/d/1h_nVj0zuzlOH0FvPazQeyYynH1bbZw-E4MJKmSuzkJ8
